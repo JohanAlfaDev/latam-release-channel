@@ -1,0 +1,5 @@
+*.json linguist-detectable=false
+*.sig linguist-detectable=false
+*.txt linguist-detectable=false
+*.sha256 linguist-detectable=false
+*.gz linguist-detectable=false
