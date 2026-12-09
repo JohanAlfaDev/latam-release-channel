@@ -5,10 +5,10 @@
     "architecture": "arm64",
     "published": true,
     "version": "V2.5",
-    "revision": 4,
+    "revision": 5,
     "minimum_updater": 2,
     "package": "releases/V2.5.tar.gz",
-    "sha256": "511229bfc81a54b0ff79e989fa753bfaef53e42c09f473fde99a1bc89ac01629",
+    "sha256": "03d29fee1a9c1f866269fc77d8d2ac0f3020787f303fb734be16767be1c3c751",
     "files": [
         {
             "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
@@ -22,6 +22,11 @@
         },
         {
             "path": "usr/local/lib/latam/protected/latam-xray-users",
+            "mode": "0700",
+            "validator": "binary"
+        },
+        {
+            "path": "usr/local/lib/latam/protected/latam-update-engine",
             "mode": "0700",
             "validator": "binary"
         }
