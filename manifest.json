@@ -4,10 +4,10 @@
     "channel": "stable",
     "published": true,
     "version": "V2.5",
-    "revision": 4,
+    "revision": 7,
     "minimum_updater": 2,
     "package": "releases/V2.5.tar.gz",
-    "sha256": "df6b4ed6b1afa12a744f21a9465aa4fd3af116a9fdba70504ff506adcd89c9e3",
+    "sha256": "c3c746fd448108c4e3df2bf0d4aca33ce0f695129a0c9c7d369a6394cff644be",
     "files": [
         {
             "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
@@ -23,6 +23,16 @@
             "path": "usr/local/lib/latam/protected/latam-xray-users",
             "mode": "0700",
             "validator": "binary"
+        },
+        {
+            "path": "usr/local/lib/latam/protected/bhttp-server",
+            "mode": "0700",
+            "validator": "binary"
+        },
+        {
+            "path": "etc/SCRIPT-LATAM/modules/bhttp.sh",
+            "mode": "0700",
+            "validator": "bash"
         }
     ],
     "service_actions": []

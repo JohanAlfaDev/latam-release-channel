@@ -5,10 +5,10 @@
     "architecture": "arm64",
     "published": true,
     "version": "V2.5",
-    "revision": 5,
+    "revision": 7,
     "minimum_updater": 2,
     "package": "releases/V2.5.tar.gz",
-    "sha256": "03d29fee1a9c1f866269fc77d8d2ac0f3020787f303fb734be16767be1c3c751",
+    "sha256": "8f362eab1d6753e191da594dca99a3da6c3bf8b15b3756fd28206905d9463b02",
     "files": [
         {
             "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
@@ -29,6 +29,16 @@
             "path": "usr/local/lib/latam/protected/latam-update-engine",
             "mode": "0700",
             "validator": "binary"
+        },
+        {
+            "path": "usr/local/lib/latam/protected/bhttp-server",
+            "mode": "0700",
+            "validator": "binary"
+        },
+        {
+            "path": "etc/SCRIPT-LATAM/modules/bhttp.sh",
+            "mode": "0700",
+            "validator": "bash"
         }
     ],
     "service_actions": []
