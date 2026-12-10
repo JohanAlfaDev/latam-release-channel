@@ -1,29 +1,34 @@
 {
-    "schema": 2,
-    "product": "SCRIPT LATAM",
-    "channel": "stable",
-    "published": true,
-    "version": "V2.5",
-    "revision": 4,
-    "minimum_updater": 2,
-    "package": "releases/V2.5.tar.gz",
-    "sha256": "df6b4ed6b1afa12a744f21a9465aa4fd3af116a9fdba70504ff506adcd89c9e3",
-    "files": [
-        {
-            "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
-            "mode": "0700",
-            "validator": "bash"
-        },
-        {
-            "path": "usr/local/lib/latam/protected/menu-core",
-            "mode": "0700",
-            "validator": "binary"
-        },
-        {
-            "path": "usr/local/lib/latam/protected/latam-xray-users",
-            "mode": "0700",
-            "validator": "binary"
-        }
-    ],
-    "service_actions": []
+  "schema": 2,
+  "product": "SCRIPT LATAM",
+  "channel": "stable",
+  "published": true,
+  "version": "V2.5",
+  "revision": 5,
+  "minimum_updater": 2,
+  "package": "releases/V2.5.tar.gz",
+  "sha256": "10fa4048634fcb8671af97604f93d400aeb8defffc0e53052c05e3dd94681908",
+  "files": [
+    {
+      "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/menu-core",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/latam-xray-users",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/latam-update-engine",
+      "mode": "0700",
+      "validator": "binary"
+    }
+  ],
+  "service_actions": []
 }

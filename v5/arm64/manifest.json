@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "product": "SCRIPT LATAM",
+  "channel": "stable",
+  "architecture": "arm64",
+  "published": true,
+  "version": "V2.5",
+  "revision": 10,
+  "minimum_updater": 5,
+  "package": "releases/V2.5.tar.gz",
+  "sha256": "191d1359de2adbfabaf1deb810d0be896da587a506270a857430a670d88aff4a",
+  "files": [
+    {
+      "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/menu-core",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/latam-xray-users",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/bhttp-server",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/modules/bhttp.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "usr/local/lib/latam/bhttp-ota-migrate.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "usr/local/lib/latam/bhttp-ota-worker.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "etc/systemd/system/latam-bhttp-ota-migrate.service",
+      "mode": "0644",
+      "validator": "systemd"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/librespeed-cli",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/LICENSE",
+      "mode": "0644",
+      "validator": "text"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/NOTICE",
+      "mode": "0644",
+      "validator": "text"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/librespeed-cli-1.0.15-source.tar.gz",
+      "mode": "0644",
+      "validator": "source_archive"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/bin/arm64/udp-custom",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/modules/udp_custom.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/modules/udp_latam.sh",
+      "mode": "0700",
+      "validator": "bash"
+    }
+  ],
+  "service_actions": [
+    {
+      "service": "latam-bhttp-ota-migrate.service",
+      "action": "restart"
+    }
+  ]
+}

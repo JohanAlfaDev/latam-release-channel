@@ -3,3 +3,6 @@
 *.txt linguist-detectable=false
 *.sha256 linguist-detectable=false
 *.gz linguist-detectable=false
+
+# LATAM Ed25519 signatures
+*.sig binary

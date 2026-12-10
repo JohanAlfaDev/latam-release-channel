@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "product": "SCRIPT LATAM",
+  "channel": "stable",
+  "published": true,
+  "version": "V2.5",
+  "revision": 6,
+  "minimum_updater": 5,
+  "package": "releases/V2.5.tar.gz",
+  "sha256": "1fc4150976435bce735cb02761fd4ca24b6e31f2a3dc5a47364e7f2bd8edcb43",
+  "files": [
+    {
+      "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/menu-core",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/latam-xray-users",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/librespeed-cli",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/LICENSE",
+      "mode": "0644",
+      "validator": "text"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/NOTICE",
+      "mode": "0644",
+      "validator": "text"
+    },
+    {
+      "path": "usr/local/lib/latam/speedtest/librespeed-cli-1.0.15-source.tar.gz",
+      "mode": "0644",
+      "validator": "source_archive"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/bin/amd64/udp-custom",
+      "mode": "0700",
+      "validator": "binary"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/modules/udp_custom.sh",
+      "mode": "0700",
+      "validator": "bash"
+    },
+    {
+      "path": "etc/SCRIPT-LATAM/modules/udp_latam.sh",
+      "mode": "0700",
+      "validator": "bash"
+    }
+  ],
+  "service_actions": []
+}

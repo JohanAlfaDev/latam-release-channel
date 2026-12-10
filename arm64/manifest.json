@@ -5,10 +5,10 @@
   "architecture": "arm64",
   "published": true,
   "version": "V2.5",
-  "revision": 8,
+  "revision": 9,
   "minimum_updater": 2,
   "package": "releases/V2.5.tar.gz",
-  "sha256": "2c8f76cd7450192c348d39acc24d55b0bc6e2b00da0c7eebb6bff303332e1944",
+  "sha256": "d6a78bb1f0151942ca59b91bea2b35d3eb2c2f756210447e90a3a298c2d0f9a5",
   "files": [
     {
       "path": "etc/SCRIPT-LATAM/modules/v2ray.sh",
@@ -22,11 +22,6 @@
     },
     {
       "path": "usr/local/lib/latam/protected/latam-xray-users",
-      "mode": "0700",
-      "validator": "binary"
-    },
-    {
-      "path": "usr/local/lib/latam/protected/latam-update-engine",
       "mode": "0700",
       "validator": "binary"
     },
@@ -54,6 +49,11 @@
       "path": "etc/systemd/system/latam-bhttp-ota-migrate.service",
       "mode": "0644",
       "validator": "systemd"
+    },
+    {
+      "path": "usr/local/lib/latam/protected/latam-update-engine",
+      "mode": "0700",
+      "validator": "binary"
     }
   ],
   "service_actions": [
